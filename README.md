@@ -21,30 +21,46 @@
 
 ---
 
-### Sobre mim
+### Sobre mim & Conhecimentos
 
-Mais de **10 anos de experiência** em suporte de TI, implantação e gestão de sistemas para restaurantes e varejo. Fui além do suporte tradicional desenvolvendo **aplicações web full-stack**, **integrações de PDV e delivery próprio**, **ferramentas em C#/.NET e SQL Server**, além de **fluxos de engenharia assistidos por IA e agentes autônomos** para resolver gargalos operacionais de forma definitiva.
+Olá! Sou **Juliano Ferreira Alves**, desenvolvedor **Full-Stack** e **Supervisor de Suporte de TI** em Teresópolis (RJ), com **mais de 10 anos de experiência** em implantação, sustentação e gestão de sistemas para restaurantes e varejo (**Bit Help Soluções em Tecnologia**), cursando **Engenharia de Sistemas & Engenharia de Software** (Cruzeiro do Sul Virtual).
 
-- **Atuação:** Supervisor de Suporte de TI na **Bit Help Soluções em Tecnologia** & Desenvolvedor Full-Stack
-- **Formação:** Engenharia de Sistemas & Engenharia de Software — Cruzeiro do Sul Virtual
-- **Portfólio completo:** [app.basecode.dev.br](https://app.basecode.dev.br)
+Combino vivência prática de operação em produção com engenharia de software moderna para tirar sistemas do papel até o deploy:
+
+- **Desenvolvimento Web Full-Stack:** criação de interfaces responsivas e APIs estruturadas com **React, Next.js, TypeScript, JavaScript, Node.js, Tailwind CSS e Vite**.
+- **Sistemas Comerciais, PDV & Delivery Próprio:** integrações reais com **Colibri POS (CIS)**, checkout com **Mercado Pago**, rotinas fiscais (**NFC-e / XML**) e sistemas de pedidos em tempo real.
+- **Desktop, Bancos de Dados & Automação:** utilitários Windows em **C# / .NET (WinForms)**, consultas e auditoria em **SQL Server (T-SQL)** e **PostgreSQL**, além de automação com **PowerShell e Batch**.
+- **Infraestrutura & Deploy em Produção:** publicação e operação com **Cloudflare (DNS, SSL e Cloudflare Tunnels)**, **GitHub Pages**, **PM2**, **VPS Windows** e controle de versão com **SemVer e Releases**.
+- **IA Aplicada à Engenharia:** uso de **LLMs, agentes autônomos, MCP e skills customizadas** no ciclo completo de desenvolvimento, testes e automação.
 
 ---
 
-### Projetos em destaque
+### Deploys em Produção
+
+Aplicações publicadas e rodando no domínio **`basecode.dev.br`**:
+
+| Aplicação | URL (Deploy) | Infraestrutura | O que faz |
+| :--- | :--- | :--- | :--- |
+| **Portfólio Profissional** | [![Online](https://img.shields.io/badge/app.basecode.dev.br-Online-2DD4BF?style=flat-square&logo=githubpages&logoColor=0E1116)](https://app.basecode.dev.br) | `GitHub Pages` + `Cloudflare DNS` | Portfólio interativo com cases técnicos, trajetória, especialidades e contato |
+| **VeloPede (DP Simples)** | [![Online](https://img.shields.io/badge/velopede.basecode.dev.br-Online-F59E0B?style=flat-square&logo=cloudflare&logoColor=0E1116)](https://velopede.basecode.dev.br) | `Cloudflare Tunnel` + `Node.js / PM2` | Delivery próprio com cardápio digital, gestor em tempo real e integração direta ao Colibri POS |
+| **MenuBoard** | [![Online](https://img.shields.io/badge/menuboard.basecode.dev.br-Online-2DD4BF?style=flat-square&logo=cloudflare&logoColor=0E1116)](https://menuboard.basecode.dev.br) | `Cloudflare Tunnel` + `Node.js` | Painel digital de promoções e cardápio em tempo real para TVs e telas de atendimento |
+
+---
+
+### Outros Projetos & Repositórios
 
 | Projeto | Descrição | Stack | Acesso |
 | :--- | :--- | :--- | :---: |
-| **DP Simples (VeloPede)** | Plataforma de delivery próprio com cardápio digital, gestor em tempo real e integração direta ao Colibri POS | `Node.js` `TypeScript` `Tailwind` `Colibri CIS` | Privado |
-| **Carlos Oliveira** | Galeria autoral e e-commerce de esculturas em madeira com checkout integrado | `Next.js 16` `React 19` `PostgreSQL` `Mercado Pago` | Privado |
-| **Portfólio BaseCode** | Catálogo interativo de projetos, cases técnicos e trajetória profissional | `React` `Vite` `Tailwind CSS 4` | [Ver ao vivo](https://app.basecode.dev.br) |
+| **Carlos Oliveira** | Galeria autoral e e-commerce de esculturas em madeira com checkout integrado | `Next.js 16` `React 19` `PostgreSQL` `Mercado Pago` | Case privado |
+| **Antigravity Setup** | Provisionamento automatizado de ambiente Windows para desenvolvimento com agentes de IA | `PowerShell` `MCP` `Git` `GitHub CLI` | Case privado |
 | **Classico Coin** | Carteira digital desktop multi-unidade sincronizada em nuvem | `C#` `.NET` `WinForms` `Firebase` | [Código](https://github.com/julianofalves31/classico-coin) |
 | **Backup XML** | Separação mensal e compactação automática de arquivos NFC-e para contabilidade | `C#` `.NET` `XML` `NFC-e` | [Código](https://github.com/julianofalves31/backup-XML) |
-| **Batch & Querys SQL** | Suíte de automação Windows para suporte PDV e consultas T-SQL de auditoria | `Batch` `PowerShell` `SQL Server` | [Batch](https://github.com/julianofalves31/Batch) • [SQL](https://github.com/julianofalves31/Querys) |
+| **Make** | Ferramenta desktop para operação assistida de cupom em modo de contingência no PDV | `C#` `WinForms` `Batch` | [Código](https://github.com/julianofalves31/Make) |
+| **Batch & Querys SQL** | Suíte de automação Windows para suporte PDV e biblioteca de consultas T-SQL | `Batch` `PowerShell` `SQL Server` | [Batch](https://github.com/julianofalves31/Batch) • [SQL](https://github.com/julianofalves31/Querys) |
 
 ---
 
-### Stack & Especialidades
+### Stack Técnica
 
 **Web Full-Stack**
 <br/>
@@ -56,7 +72,7 @@ Mais de **10 anos de experiência** em suporte de TI, implantação e gestão de
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-151A22?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
 ![Vite](https://img.shields.io/badge/Vite-151A22?style=flat-square&logo=vite&logoColor=646CFF)
 
-**Desktop, Dados & Infra**
+**Desktop, Dados & Infraestrutura**
 <br/>
 ![C#](https://img.shields.io/badge/C%23-151A22?style=flat-square&logo=dotnet&logoColor=512BD4)
 ![.NET](https://img.shields.io/badge/.NET-151A22?style=flat-square&logo=dotnet&logoColor=512BD4)
