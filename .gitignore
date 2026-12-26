@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+secrets.*
+credentials.*
+*.pfx
+*.p12
+*.key
+*.pem
